@@ -7,6 +7,7 @@ vim.keymap.set({ "n", "x" }, "J", "5j", { noremap = true, silent = true })
 vim.keymap.set({ "n", "x" }, "K", "5k", { noremap = true, silent = true })
 vim.keymap.set({ "n", "x" }, "H", "^", { noremap = true, silent = true })
 vim.keymap.set({ "n", "x" }, "L", "$", { noremap = true, silent = true })
+vim.keymap.set({ "n", "x" }, "<C-j>", "J", { noremap = true, silent = true })
 vim.keymap.set({ "n" }, "<C-l>", "<C-l>:noh<CR>", { noremap = true, silent = true })
 
 vim.keymap.set({ "n", "x", "o" }, "f", function()
